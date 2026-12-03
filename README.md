@@ -2,7 +2,7 @@
 
 **Student:** Ariana Cruz · **Student ID:** 101346000
 **Repository:** https://github.com/cozyyyaria/101346000_comp3123_labtest2
-**Live app (Vercel):** _add your Vercel URL here_
+**Live app (Vercel):** https://101346000-comp3123-labtest2.vercel.app
 
 A responsive React weather app that shows the current weather and a 5-day forecast for any city, using live data from the **OpenWeatherMap API**.
 
@@ -80,28 +80,31 @@ Imported from GitHub into Vercel (framework preset: **Vite**; build command `npm
 ## Screenshots
 
 ### Default load (Toronto, dark theme)
-![Toronto](screenshots/01-toronto-dark.png)
+![Toronto](screenshots/1-toronto-dark.png)
 
 ### Search for another city
-![Search](screenshots/02-search.png)
+![Search](screenshots/2-search-different-country.png)
 
 ### Light theme
-![Light theme](screenshots/03-light-theme.png)
+![Light theme](screenshots/3-Light-theme.png)
 
 ### City not found (error handling)
-![Error](screenshots/04-error.png)
+![Error](screenshots/4-error.png)
 
 ### Mobile view
-![Mobile](screenshots/05-mobile.png)
+![Mobile](screenshots/5-mobile.png)
 
 ### Postman – current weather endpoint
-![Postman weather](screenshots/06-postman-weather.png)
+![Postman weather](screenshots/6-postman-current-weather.png)
 
 ### Postman – forecast endpoint
-![Postman forecast](screenshots/07-postman-forecast.png)
+![Postman forecast](screenshots/7-postman-forecast.png)
+
+### Postman – city not found (404)
+![Postman 404](screenshots/nocityfound.png)
 
 ### Live app on Vercel
-![Vercel](screenshots/08-vercel.png)
+![Vercel](screenshots/8-vercel.png)
 
 ## Notes and assumptions
 - Temperatures are shown in °C (`units=metric`); wind is converted from m/s to km/h.
