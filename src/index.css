@@ -17,7 +17,7 @@
   --bg: #e9eef6;
   --bg-grad: radial-gradient(circle at 20% 0%, #ffffff 0%, #e3e9f3 55%, #d3dcea 100%);
   --panel: #ffffff;
-  --panel-soft: #f1f4f9;
+  --panel-soft: #c9d8ee; /* tinted so white weather icons stay visible */
   --text: #1f2633;
   --muted: #5c6678;
   --accent: #1e6fe0;
@@ -218,7 +218,15 @@ body {
   transition: background 0.2s, transform 0.2s;
 }
 .forecast-day:hover { background: color-mix(in srgb, var(--accent) 18%, transparent); transform: translateY(-3px); }
-.forecast-day img { width: 52px; height: 52px; }
+.forecast-day img {
+  width: 52px;
+  height: 52px;
+  /* OpenWeatherMap icons are mostly white/grey, so a shadow keeps them visible on light backgrounds */
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.35));
+}
+:root[data-theme='light'] .forecast-day img {
+  filter: drop-shadow(0 2px 4px rgba(20, 40, 80, 0.55));
+}
 .fd-name { font-size: 0.9rem; }
 .fd-temp { font-weight: 800; margin-top: 4px; }
 .fd-temp small { color: var(--muted); font-weight: 600; }
